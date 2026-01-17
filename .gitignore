@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+.venv/
+
+# Logs/outputs
+rag_output.txt
+*.log
+
+# Chroma DB (generated files)
+chroma_knowledge_base/
+*.sqlite3
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
